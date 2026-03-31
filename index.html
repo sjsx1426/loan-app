@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mini Loan App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>💰 Loan App</h1>
+
+    <!-- Auth Section -->
+    <div id="auth">
+        <input type="text" id="name" placeholder="Name">
+        <input type="email" id="email" placeholder="Email">
+        <input type="password" id="password" placeholder="Password">
+        <button onclick="register()">Register</button>
+        <button onclick="login()">Login</button>
+    </div>
+
+    <!-- Dashboard -->
+    <div id="dashboard" class="hidden">
+        <h2>Apply Loan</h2>
+
+        <input type="number" id="amount" placeholder="Loan Amount">
+        <input type="number" id="rate" placeholder="Interest %">
+        <input type="number" id="time" placeholder="Months">
+
+        <button onclick="applyLoan()">Apply</button>
+        <button onclick="calculateEMI()">Calculate EMI</button>
+
+        <p id="emiResult"></p>
+
+        <h3>Your Loans</h3>
+        <ul id="loanList"></ul>
+
+        <button onclick="logout()">Logout</button>
+    </div>
+
+</div>
+
+<script src="j.js"></script>
+</body>
+</html>
